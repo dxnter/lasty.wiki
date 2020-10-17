@@ -53,17 +53,23 @@ Returns the most recently listened track.
 Returns the 10 most recently listened to tracks.
 
 ### tracks
-**Usage:** `,l tracks` or `,l tracks <lastFMUsername> <period>`
+**Usage:** `,l tracks [period]` or `,l tracks <lastFMUsername> <period>`
+
+*Note: A period is optional and defaulted to `all` when fetching your own listening data. A period is required when a `lastFMUsername` is entered.*
 
 Returns the most listened to tracks for a given time period.
 
 ### artists
-**Usage:** `,l artists` or `,l artists <lastFMUsername> <period>`
+**Usage:** `,l artists [period]` or `,l artists <lastFMUsername> <period>`
+
+*Note: A period is optional and defaulted to `all` when fetching your own listening data. A period is required when a `lastFMUsername` is entered.*
 
 Returns the most listened to artists for a given time period.
 
 ### albums
-**Usage:** `,l tracks` or `,l albums <lastFMUsername> <period>`
+**Usage:** `,l albums [period]` or `,l albums <lastFMUsername> <period>`
+
+*Note: A period is optional and defaulted to `all` when fetching your own listening data. A period is required when a `lastFMUsername` is entered.*
 
 Returns the most listened to albums for a given time period.
 
