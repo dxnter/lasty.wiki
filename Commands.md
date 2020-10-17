@@ -1,4 +1,4 @@
-On this page are all of the commands available on Lasty. The commands are separated into two seconds; Last.fm Commands and General Commands. Before each command use the prefix set in `config.json`. For example purposes, the command prefix used in the wiki will be `,`
+On this page are all of the commands available on Lasty. The commands are separated into two sections; Last.fm Commands and General Commands. Before each command use the prefix set in `config.json`. For example purposes, the command prefix used in the wiki will be `,`
 <br/>
 See [Configuration](https://github.com/dxnter/lasty#configuration).
 
