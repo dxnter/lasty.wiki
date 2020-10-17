@@ -82,6 +82,10 @@ Returns the top albums of an artist sorted by popularity.
 
 Returns the top albums of an artist sorted by popularity.
 
+### help
+**Usage:** `,l help`
+
+Returns the above Last.fm Commands.
 
 ## General Commands
 
@@ -94,3 +98,8 @@ Returns basic information about the Discord server.
 **Usage:** `,clear <numberOfMessages>`
 
 **Administrator Only**: Clears a number of messages from the chat. Valid `numberOfMessages` is 1-100. 
+
+### help
+**Usage:** `,help`
+
+Returns the above General Commands.
