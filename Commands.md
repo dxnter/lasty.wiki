@@ -81,3 +81,16 @@ Returns the top albums of an artist sorted by popularity.
 **Usage:** `,l toptracks Death Grips`
 
 Returns the top albums of an artist sorted by popularity.
+
+
+## General Commands
+
+### serverinfo
+**Usage:** `,serverinfo`
+
+Returns basic information about the Discord server.
+
+### clear
+**Usage:** `,clear <numberOfMessages>`
+
+**Administrator Only**: Clears a number of messages from the chat. Valid `numberOfMessages` is 1-100. 
