@@ -3,7 +3,6 @@ On this page are all of the commands available on Lasty. The commands are separa
 See [Configuration](https://github.com/dxnter/lasty#configuration).
 
 ## Last.fm Commands
-The character `l` is required before all Last.fm commands.
 
 **Valid Periods**
 * week
@@ -14,84 +13,77 @@ The character `l` is required before all Last.fm commands.
 * all
 
 ### set
-**Usage:** `,l set <lastFMUsername>`
+**Usage:** `,set <lastFMUsername>`
 
 Sets your Last.fm username with Lasty.
 
 ### delete
 Alternate: **reset**
 
-**Usage:** `,l delete`
+**Usage:** `,delete`
 
 Deletes your Last.fm username from Lasty.
 
 ### sub
-**Usage:** `,l sub`
+**Usage:** `,sub`
 
 Subscribes you to the Weekly Recap. A personalized listening report sent to you every week.
 
 ### unsub
-**Usage:** `,l unsub`
+**Usage:** `,unsub`
 
 Unsubscribes you from the Weekly Recap. A personalized listening report sent to you every week.
 
 ### info
-**Usage:** `,l info` or `,l info <lastFMUsername>`
+**Usage:** `,info` or `,info <lastFMUsername>`
 
 Returns information about a Last.fm profile.
 
 ### np
 **Usage:** `,np` or `,np <lastFMUsername>`
 
-*Note: Do not use the character `l` before `np`*
-
 Returns the most recently listened track.
 
 ### recent
-**Usage:** `,l recent` or `,l recent <lastFMUsername>`
+**Usage:** `,recent` or `,recent <lastFMUsername>`
 
 Returns the 10 most recently listened to tracks.
 
 ### tracks
-**Usage:** `,l tracks [period]` or `,l tracks <lastFMUsername> <period>`
+**Usage:** `,tracks [period]` or `,tracks <period> <lastFMUsername>`
 
 *Note: A period is optional and defaulted to `all` when fetching your own listening data. A period is required when a `lastFMUsername` is entered.*
 
 Returns the most listened to tracks for a given time period.
 
 ### artists
-**Usage:** `,l artists [period]` or `,l artists <lastFMUsername> <period>`
+**Usage:** `,artists [period]` or `,artists <period> <lastFMUsername>`
 
 *Note: A period is optional and defaulted to `all` when fetching your own listening data. A period is required when a `lastFMUsername` is entered.*
 
 Returns the most listened to artists for a given time period.
 
 ### albums
-**Usage:** `,l albums [period]` or `,l albums <lastFMUsername> <period>`
+**Usage:** `,albums [period]` or `,albums <period> <lastFMUsername>`
 
 *Note: A period is optional and defaulted to `all` when fetching your own listening data. A period is required when a `lastFMUsername` is entered.*
 
 Returns the most listened to albums for a given time period.
 
 ### artist
-**Usage:** `,l artist Lil Uzi Vert`
+**Usage:** `,artist Lil Uzi Vert`
 
-Returns listening data, a biography and similar artists of any given artist.
+Returns listening data, biography, and similar artists of any given artist.
 
 ### topalbums
-**Usage:** `,l topalbums Frank Ocean`
+**Usage:** `,topalbums Frank Ocean`
 
 Returns the top albums of an artist sorted by popularity.
 
 ### toptracks
-**Usage:** `,l toptracks Death Grips`
+**Usage:** `,toptracks Death Grips`
 
 Returns the top albums of an artist sorted by popularity.
-
-### help
-**Usage:** `,l help`
-
-Returns the above Last.fm Commands.
 
 ## General Commands
 
@@ -108,4 +100,4 @@ Returns basic information about the Discord server.
 ### help
 **Usage:** `,help`
 
-Returns the above General Commands.
+Returns a list of available commands.
