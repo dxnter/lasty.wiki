@@ -70,6 +70,11 @@ Returns the most listened to artists for a given time period.
 
 Returns the most listened to albums for a given time period.
 
+### cover
+**Usage:** `,cover` or `,cover <albumName>`
+
+Returns the album cover of your last listened track or of a searched album.
+
 ### artist
 **Usage:** `,artist Lil Uzi Vert`
 
