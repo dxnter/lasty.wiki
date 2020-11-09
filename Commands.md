@@ -75,6 +75,15 @@ Returns the most listened to albums for a given time period.
 
 Returns the album cover of your last listened track or of a searched album.
 
+### grid
+**Usage:** `,grid` or `,grid <gridSize> [period]`
+
+**gridSize:** `3x3` || `4x4` || `5x5`
+
+*Note: A period is optional and defaulted to `week` when using the command with no arguments or just the `gridSize`*
+
+Returns a grid image of your top listened to album covers. 
+
 ### artist
 **Usage:** `,artist Lil Uzi Vert`
 
