@@ -70,6 +70,33 @@ Returns the most listened to artists for a given time period.
 
 Returns the most listened to albums for a given time period.
 
+### whoknows
+**Alias:** wk
+
+**Usage:** `,wk` or `,wk <artistName>`
+
+Ranks the top listeners of an artist on the server.
+
+*Note: If an `artistName` isn't supplied it grabs information for your last scrobbled track.*
+
+### wkalbum
+**Alias:** wka
+
+**Usage:** `,wka` or `,wka <albumName>`
+
+Ranks the top listeners of an album on the server.
+
+*Note: If an `albumName` isn't supplied it grabs information for your last scrobbled track.*
+
+### wktrack
+**Alias:** wkt
+
+**Usage:** `,wkt` or `,wkt <trackName>`
+
+Ranks the top listeners of a track on the server.
+
+*Note: If a `trackName` isn't supplied it grabs information for your last scrobbled track.*
+
 ### cover
 **Usage:** `,cover` or `,cover <albumName>`
 
