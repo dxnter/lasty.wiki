@@ -107,7 +107,7 @@ Returns the album cover of your last listened track or of a searched album.
 
 **gridSize:** `3x3` || `4x4` || `5x5`
 
-*Note: A period is optional and defaulted to `week` when using the command with no arguments or just the `gridSize`*
+*Note: A period is optional and defaulted to `all` when using the command with no arguments or just the `gridSize`*
 
 Returns a grid image of your top listened to album covers. 
 
